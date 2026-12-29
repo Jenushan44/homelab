@@ -28,12 +28,12 @@ Immich was deployed to store and backup photos and videos from my phone without 
 
 ## Documentation
 
+## Documentation
+
 - [Docker Deployment](docker.md)
 - [Storage Configuration](storage.md)
 - [Security Configuration](security.md)
-- [Remote Access](remote-access.md)
 - [Backup and Recovery](backup.md)
-- [Troubleshooting](troubleshooting.md)
 
 ## Status
 
